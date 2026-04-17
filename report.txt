@@ -1,0 +1,6 @@
+Security Log Analysis Report
+Generated on: 2026-02-28 20:51:30.672071
+
+192.168.1.10 - 3 failed login attempts
+
+Total Failed Login Attempts: 4
